@@ -31,6 +31,7 @@ publications:
     first_author: false
     paper: "https://arxiv.org/abs/2611.30662"
     code: "https://github.com/Tencent/WeMM-Ecom"
+    models: "https://huggingface.co/collections/tencent/wemm-ecom"
   - title: "Allocate Before You Embed: Adaptive Visual Input Allocation for Video Embeddings"
     name: "AllocEmbed"
     image: "/images/publications/full/allocembed.png"
