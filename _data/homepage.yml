@@ -22,7 +22,9 @@ news:
 publications:
   - title: "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce"
     name: "WeMM-Ecom"
-    image: "https://raw.githubusercontent.com/Tencent/WeMM-Ecom/3168a108076b830f9a571b2338a365f60965cb2b/assets/wemm-ecom-leaderboard.png"
+    image: "/images/publications/full/wemm-ecom.png"
+    thumbnail: "/images/publications/thumbnails/wemm-ecom.jpg"
+    thumbnail_webp: "/images/publications/thumbnails/wemm-ecom.webp"
     authors: "Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu"
     venue: "arXiv 2026 · Technical Report"
     preprint: true
