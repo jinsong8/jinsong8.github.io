@@ -1,5 +1,8 @@
 # Newest entries first. Keep first_author aligned with the published author order.
 news:
+  - date: "2026.11"
+    datetime: "2026-11"
+    text: 'We released the <a href="https://arxiv.org/abs/2611.30662">WeMM-Ecom technical report</a> and <a href="https://huggingface.co/collections/tencent/wemm-ecom">model weights</a>.'
   - date: "2026.08"
     datetime: "2026-08"
     text: '<a href="https://arxiv.org/abs/2509.23140">TagPR</a> has been accepted to <strong>EMNLP 2026 Main</strong> (first author)!'
@@ -26,7 +29,7 @@ publications:
     thumbnail: "/images/publications/thumbnails/wemm-ecom.jpg"
     thumbnail_webp: "/images/publications/thumbnails/wemm-ecom.webp"
     authors: "Binhui Xie, Jinmin Li, Haomiao Tang, Guangting Wang, Song Jin, Jianwei Zhu, Fengyun Rao, Jing Lyu"
-    venue: "arXiv 2026 · Technical Report"
+    venue: "Technical Report 2026"
     preprint: true
     first_author: false
     paper: "https://arxiv.org/abs/2611.30662"
