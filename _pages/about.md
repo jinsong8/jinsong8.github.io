@@ -64,6 +64,7 @@ redirect_from:
         <p class="pub-authors">{{ paper.authors | escape | replace: 'Song Jin', '<strong>Song Jin</strong>' }}</p>
         <p class="pub-links">
           {% if paper.code %}<a href="{{ paper.code }}" aria-label="Source code for {{ paper.name }}">Code</a> / {% endif %}<a href="{{ paper.paper }}" aria-label="Read {{ paper.name }} on arXiv">Paper</a>
+          {% if paper.models %} / <a href="{{ paper.models }}" aria-label="Model weights for {{ paper.name }}">Models</a>{% endif %}
         </p>
         <p class="pub-venue"><span class="venue">{{ paper.venue }}</span>{% if paper.first_author %} · <span class="equal">First author</span>{% endif %}</p>
       </div>
